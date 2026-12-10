@@ -1,29 +1,8 @@
-# Python cache files
 __pycache__/
-*.py[cod]
-
-# Virtual environment
-venv/
-
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints/
-
-# PyTorch Lightning logs
-lightning_logs/
-
-# Model checkpoints
+*.pyc
 checkpoints/
-*.ckpt
-
-# Data files
-*.csv
-*.npz
-*.txt
-
-# System files
-.DS_Store
-Thumbs.db
-
-# IDE settings
-.vscode/
-.idea/
+lightning_logs/
+cloud_dataset.csv
+anomaly_results.csv
+recon_examples.npz
+recon_summary.txt
